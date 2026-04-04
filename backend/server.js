@@ -38,11 +38,15 @@ const authRoutes = require("./routes/auth");
 const vetRoutes = require("./routes/vets");
 const consultationRoutes = require("./routes/consultations");
 const prescriptionRoutes = require("./routes/prescriptions");
+const petRoutes = require("./routes/pets");
+const medicalRecordRoutes = require("./routes/medical-records");
 
 app.use("/api/auth", authRoutes);
 app.use("/api/vets", vetRoutes);
 app.use("/api/consultations", consultationRoutes);
 app.use("/api/prescriptions", prescriptionRoutes);
+app.use("/api/pets", petRoutes);
+app.use("/api/medical-records", medicalRecordRoutes);
 
 // Socket.IO for WebRTC Signaling
 io.on("connection", (socket) => {

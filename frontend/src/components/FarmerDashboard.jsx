@@ -1,5 +1,5 @@
 import { useNavigate } from 'react-router-dom';
-import { Search, CalendarClock, Pill, ShoppingCart } from 'lucide-react';
+import { Search, CalendarClock, Pill, ShoppingCart, Activity } from 'lucide-react';
 
 export default function FarmerDashboard({ user }) {
   const navigate = useNavigate();
@@ -33,6 +33,15 @@ export default function FarmerDashboard({ user }) {
           <h3 className="text-xl font-bold mb-3 text-slate-900">Prescriptions</h3>
           <p className="text-slate-500 text-sm leading-relaxed">Access your digital prescriptions safely, issued by your veterinarians.</p>
           <span className="mt-6 text-blue-600 font-semibold text-sm">View Records &rarr;</span>
+        </div>
+
+        <div className="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 flex flex-col items-center text-center hover:shadow-md hover:-translate-y-1 transition-all cursor-pointer" onClick={() => navigate('/my-pets')}>
+          <div className="w-16 h-16 bg-emerald-50 rounded-full flex items-center justify-center text-emerald-600 mb-6">
+            <Activity size={32} />
+          </div>
+          <h3 className="text-xl font-bold mb-3 text-slate-900">My Pets</h3>
+          <p className="text-slate-500 text-sm leading-relaxed">Track health history, vaccinations, and recovery of your animals.</p>
+          <span className="mt-6 text-emerald-600 font-semibold text-sm">Manage Records &rarr;</span>
         </div>
 
         <div className="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 flex flex-col items-center text-center hover:shadow-md hover:-translate-y-1 transition-all cursor-pointer" onClick={() => navigate('/pharmacy')}>

@@ -12,6 +12,8 @@ import Profile from './pages/Profile';
 import Pharmacy from './pages/Pharmacy';
 import Cart from './pages/Cart';
 import Checkout from './pages/Checkout';
+import MyPets from './pages/MyPets';
+import PetDetails from './pages/PetDetails';
 import { CartProvider } from './context/CartContext';
 
 function App() {
@@ -33,6 +35,8 @@ function App() {
             <Route path="/pharmacy" element={<Pharmacy />} />
             <Route path="/cart" element={<Cart />} />
             <Route path="/checkout" element={<Checkout />} />
+            <Route path="/my-pets" element={<MyPets />} />
+            <Route path="/pets/:petId" element={<PetDetails />} />
             <Route path="/room/:roomId" element={<VideoCall />} />
           </Routes>
         </main>
